@@ -1,0 +1,21 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "E:/2025.2/Vivado/data/rsb/busdef" \
+"../../../../Risc-v.srcs/sources_1/new/Registerfile.v" \
+"../../../../Risc-v.srcs/sources_1/new/alu.v" \
+"../../../../Risc-v.srcs/sources_1/new/alu_control.v" \
+"../../../../Risc-v.srcs/sources_1/new/decoder.v" \
+"../../../../Risc-v.srcs/sources_1/new/id_ex.v" \
+"../../../../Risc-v.srcs/sources_1/new/if_id.v" \
+"../../../../Risc-v.srcs/sources_1/new/imm_gen.v" \
+"../../../../Risc-v.srcs/sources_1/new/instr_mem.v" \
+"../../../../Risc-v.srcs/sources_1/new/mem_wb.v" \
+"../../../../Risc-v.srcs/sources_1/new/pc.v" \
+"../../../../Risc-v.srcs/sources_1/new/pc_adder.v" \
+"../../../../Risc-v.srcs/sources_1/new/pc_top.v" \
+"../../../../Risc-v.srcs/sim_1/new/tb_pc_top.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

@@ -1,0 +1,18 @@
+0.7
+2020.2
+Nov 14 2025
+19:37:27
+D:/5 stage pipeline/Risc-v/Risc-v.sim/sim_1/behav/xsim/glbl.v,1756381829,verilog,,,,glbl,,,,,,,,
+D:/5 stage pipeline/Risc-v/Risc-v.srcs/sim_1/new/tb_pc_top.v,1775512557,verilog,,,,tb_pc_top,,,E:/2025.2/Vivado/data/rsb/busdef,,,,,
+D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/Registerfile.v,1775693211,verilog,,D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/alu.v,,Registerfile,,,E:/2025.2/Vivado/data/rsb/busdef,,,,,
+D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/alu.v,1775518927,verilog,,D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/alu_control.v,,alu,,,E:/2025.2/Vivado/data/rsb/busdef,,,,,
+D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/alu_control.v,1775519450,verilog,,D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/decoder.v,,alu_control,,,E:/2025.2/Vivado/data/rsb/busdef,,,,,
+D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/decoder.v,1775516123,verilog,,D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/id_ex.v,,decoder,,,E:/2025.2/Vivado/data/rsb/busdef,,,,,
+D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/id_ex.v,1775795411,verilog,,D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/if_id.v,,id_ex,,,E:/2025.2/Vivado/data/rsb/busdef,,,,,
+D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/if_id.v,1775513541,verilog,,D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/imm_gen.v,,if_id,,,E:/2025.2/Vivado/data/rsb/busdef,,,,,
+D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/imm_gen.v,1775587508,verilog,,D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/instr_mem.v,,imm_gen,,,E:/2025.2/Vivado/data/rsb/busdef,,,,,
+D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/instr_mem.v,1775862273,verilog,,D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/mem_wb.v,,instr_mem,,,E:/2025.2/Vivado/data/rsb/busdef,,,,,
+,,,,D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/pc.v,,mem_wb,,,,,,,,
+D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/pc.v,1775512189,verilog,,D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/pc_adder.v,,pc,,,E:/2025.2/Vivado/data/rsb/busdef,,,,,
+D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/pc_adder.v,1775512608,verilog,,D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/pc_top.v,,pc_adder,,,E:/2025.2/Vivado/data/rsb/busdef,,,,,
+D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/pc_top.v,1775696147,verilog,,D:/5 stage pipeline/Risc-v/Risc-v.srcs/sim_1/new/tb_pc_top.v,,pc_top,,,E:/2025.2/Vivado/data/rsb/busdef,,,,,
