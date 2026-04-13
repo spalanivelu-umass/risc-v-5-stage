@@ -11,19 +11,20 @@ module if_id (
     output reg [31:0] instr_out
 );
 
-always @(posedge clk) begin
+always @(posedge clk or posedge reset) begin
     if (reset) begin
-        pc_out <= 0;
-        instr_out <= 0;
+        pc_out <= 32'b0;
+        instr_out <= 32'b0;
     end
     else if (flush) begin
-        pc_out <= 0;
-        instr_out <= 0;
+        pc_out <= 32'b0;
+        instr_out <= 32'b0;
     end
     else if (!stall) begin
         pc_out <= pc_in;
         instr_out <= instr_in;
     end
+    // If stall is 1, pc_out and instr_out will retain their current values
 end
 
 endmodule
