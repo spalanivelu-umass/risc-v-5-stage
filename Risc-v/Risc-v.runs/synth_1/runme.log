@@ -1,0 +1,835 @@
+
+*** Running vivado
+    with args -log pc_top.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source pc_top.tcl
+
+
+
+****** Vivado v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Wed Apr 22 19:41:45 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source pc_top.tcl -notrace
+create_project: Time (s): cpu = 00:00:11 ; elapsed = 00:00:08 . Memory (MB): peak = 523.895 ; gain = 218.742
+Command: read_checkpoint -auto_incremental -incremental {D:/5 stage pipeline/Risc-v/Risc-v.srcs/utils_1/imports/synth_1/pc_top.dcp}
+INFO: [Vivado 12-5825] Read reference checkpoint from D:/5 stage pipeline/Risc-v/Risc-v.srcs/utils_1/imports/synth_1/pc_top.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top pc_top -part xc7a12ticsg325-1L
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a12ti'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a12ti'
+INFO: [Device 21-403] Loading part xc7a12ticsg325-1L
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 19128
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:08 . Memory (MB): peak = 1249.184 ; gain = 543.113
+---------------------------------------------------------------------------------
+INFO: [Synth 8-11241] undeclared symbol 'reg_write_id', assumed default net type 'wire' [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/pc_top.v:110]
+INFO: [Synth 8-6157] synthesizing module 'pc_top' [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/pc_top.v:1]
+INFO: [Synth 8-6157] synthesizing module 'pc_adder' [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/pc_adder.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'pc_adder' (0#1) [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/pc_adder.v:1]
+INFO: [Synth 8-6157] synthesizing module 'pc' [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/pc.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'pc' (0#1) [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/pc.v:1]
+INFO: [Synth 8-6157] synthesizing module 'instr_mem' [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/instr_mem.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'instr_mem' (0#1) [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/instr_mem.v:1]
+INFO: [Synth 8-6157] synthesizing module 'gshare_predictor' [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/gshare_predictor.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'gshare_predictor' (0#1) [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/gshare_predictor.v:1]
+INFO: [Synth 8-6157] synthesizing module 'btb' [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/btb.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'btb' (0#1) [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/btb.v:1]
+INFO: [Synth 8-6157] synthesizing module 'if_id' [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/if_id.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'if_id' (0#1) [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/if_id.v:1]
+INFO: [Synth 8-6157] synthesizing module 'decoder' [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/decoder.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'decoder' (0#1) [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/decoder.v:1]
+INFO: [Synth 8-6157] synthesizing module 'imm_gen' [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/imm_gen.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'imm_gen' (0#1) [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/imm_gen.v:1]
+INFO: [Synth 8-6157] synthesizing module 'hazard_detection' [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/hazard_detection.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'hazard_detection' (0#1) [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/hazard_detection.v:1]
+INFO: [Synth 8-6157] synthesizing module 'Registerfile' [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/Registerfile.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'Registerfile' (0#1) [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/Registerfile.v:1]
+INFO: [Synth 8-6157] synthesizing module 'id_ex' [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/id_ex.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'id_ex' (0#1) [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/id_ex.v:1]
+INFO: [Synth 8-6157] synthesizing module 'forwarding_unit' [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/forwarding_unit.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'forwarding_unit' (0#1) [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/forwarding_unit.v:1]
+INFO: [Synth 8-6157] synthesizing module 'alu_control' [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/alu_control.v:1]
+INFO: [Synth 8-226] default block is never used [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/alu_control.v:34]
+INFO: [Synth 8-6155] done synthesizing module 'alu_control' (0#1) [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/alu_control.v:1]
+INFO: [Synth 8-6157] synthesizing module 'alu' [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/alu.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'alu' (0#1) [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/alu.v:1]
+INFO: [Synth 8-6157] synthesizing module 'ex_mem' [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/ex_mem.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'ex_mem' (0#1) [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/ex_mem.v:1]
+INFO: [Synth 8-6157] synthesizing module 'data_mem' [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/data_mem.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'data_mem' (0#1) [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/data_mem.v:1]
+INFO: [Synth 8-6157] synthesizing module 'mem_wb' [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/mem_wb.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'mem_wb' (0#1) [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/mem_wb.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'pc_top' (0#1) [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/pc_top.v:1]
+WARNING: [Synth 8-7137] Register btb_tag_reg in module btb has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code 
+WARNING: [Synth 8-7137] Register btb_target_reg in module btb has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code 
+WARNING: [Synth 8-4767] Trying to implement RAM 'btb_tag_reg' in registers. Block RAM or DRAM implementation is not possible; see log for reasons. [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/btb.v:28]
+Reason is one or more of the following :
+	1: RAM is sensitive to asynchronous reset signal. this RTL style is not supported. 
+WARNING: [Synth 8-4767] Trying to implement RAM 'btb_target_reg' in registers. Block RAM or DRAM implementation is not possible; see log for reasons. [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/btb.v:29]
+Reason is one or more of the following :
+	1: RAM is sensitive to asynchronous reset signal. this RTL style is not supported. 
+WARNING: [Synth 8-7129] Port addr[31] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[30] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[29] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[28] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[27] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[26] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[25] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[24] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[23] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[22] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[21] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[20] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[19] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[18] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[17] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[16] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[15] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[14] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[13] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[12] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[11] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[10] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[9] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[8] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[1] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[0] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instr[19] in module imm_gen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instr[18] in module imm_gen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instr[17] in module imm_gen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instr[16] in module imm_gen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instr[15] in module imm_gen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instr[14] in module imm_gen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instr[13] in module imm_gen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instr[12] in module imm_gen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_fetch[31] in module gshare_predictor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_fetch[30] in module gshare_predictor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_fetch[29] in module gshare_predictor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_fetch[28] in module gshare_predictor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_fetch[27] in module gshare_predictor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_fetch[26] in module gshare_predictor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_fetch[25] in module gshare_predictor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_fetch[24] in module gshare_predictor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_fetch[23] in module gshare_predictor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_fetch[22] in module gshare_predictor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_fetch[21] in module gshare_predictor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_fetch[20] in module gshare_predictor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_fetch[19] in module gshare_predictor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_fetch[18] in module gshare_predictor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_fetch[17] in module gshare_predictor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_fetch[16] in module gshare_predictor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_fetch[15] in module gshare_predictor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_fetch[14] in module gshare_predictor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_fetch[13] in module gshare_predictor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_fetch[12] in module gshare_predictor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_fetch[1] in module gshare_predictor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_fetch[0] in module gshare_predictor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[31] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[30] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[29] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[28] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[27] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[26] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[25] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[24] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[23] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[22] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[21] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[20] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[19] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[18] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[17] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[16] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[15] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[14] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[13] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[12] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[11] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[10] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[1] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[0] in module instr_mem is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 1530.020 ; gain = 823.949
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:17 ; elapsed = 00:00:20 . Memory (MB): peak = 1530.020 ; gain = 823.949
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:17 ; elapsed = 00:00:20 . Memory (MB): peak = 1530.020 ; gain = 823.949
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.167 . Memory (MB): peak = 1530.020 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [D:/5 stage pipeline/Risc-v/Risc-v.srcs/constrs_1/new/timing.xdc]
+Finished Parsing XDC File [D:/5 stage pipeline/Risc-v/Risc-v.srcs/constrs_1/new/timing.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 1577.219 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.189 . Memory (MB): peak = 1577.219 ; gain = 0.000
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:31 ; elapsed = 00:00:35 . Memory (MB): peak = 1577.219 ; gain = 871.148
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a12ticsg325-1L
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:31 ; elapsed = 00:00:35 . Memory (MB): peak = 1577.219 ; gain = 871.148
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:31 ; elapsed = 00:00:35 . Memory (MB): peak = 1577.219 ; gain = 871.148
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:47 ; elapsed = 00:00:55 . Memory (MB): peak = 1577.219 ; gain = 871.148
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   32 Bit       Adders := 4     
+	   3 Input   32 Bit       Adders := 1     
+	   2 Input    2 Bit       Adders := 1     
++---XORs : 
+	   2 Input     32 Bit         XORs := 1     
+	   2 Input     10 Bit         XORs := 1     
++---Registers : 
+	               32 Bit    Registers := 75    
+	               10 Bit    Registers := 3     
+	                7 Bit    Registers := 2     
+	                5 Bit    Registers := 5     
+	                3 Bit    Registers := 1     
+	                2 Bit    Registers := 1024  
+	                1 Bit    Registers := 27    
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 13    
+	   9 Input   32 Bit        Muxes := 1     
+	   3 Input   32 Bit        Muxes := 2     
+	   2 Input   10 Bit        Muxes := 2     
+	   2 Input    7 Bit        Muxes := 2     
+	   2 Input    5 Bit        Muxes := 3     
+	   2 Input    4 Bit        Muxes := 2     
+	   8 Input    4 Bit        Muxes := 1     
+	   2 Input    3 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 3     
+	   2 Input    1 Bit        Muxes := 1073  
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 40 (col length:40)
+BRAMs: 40 (col length: RAMB18 40 RAMB36 20)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7129] Port addr[31] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[30] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[29] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[28] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[27] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[26] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[25] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[24] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[23] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[22] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[21] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[20] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[19] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[18] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[17] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[16] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[15] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[14] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[13] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[12] in module data_mem is either unconnected or has no load
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:03:13 ; elapsed = 00:03:25 . Memory (MB): peak = 1622.285 ; gain = 916.215
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++------------+------------+-----------+----------------------+----------------+
+|Module Name | RTL Object | Inference | Size (Depth x Width) | Primitives     | 
++------------+------------+-----------+----------------------+----------------+
+|dmem        | ram_reg    | Implied   | 64 x 32              | RAM64X1S x 32  | 
++------------+------------+-----------+----------------------+----------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:03:19 ; elapsed = 00:03:32 . Memory (MB): peak = 1640.410 ; gain = 934.340
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:04:35 ; elapsed = 00:04:49 . Memory (MB): peak = 1842.641 ; gain = 1136.570
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Final Mapping Report
++------------+------------+-----------+----------------------+----------------+
+|Module Name | RTL Object | Inference | Size (Depth x Width) | Primitives     | 
++------------+------------+-----------+----------------------+----------------+
+|dmem        | ram_reg    | Implied   | 64 x 32              | RAM64X1S x 32  | 
++------------+------------+-----------+----------------------+----------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:05:02 ; elapsed = 00:05:16 . Memory (MB): peak = 1843.895 ; gain = 1137.824
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:05:07 ; elapsed = 00:05:21 . Memory (MB): peak = 1928.328 ; gain = 1222.258
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:05:07 ; elapsed = 00:05:21 . Memory (MB): peak = 1928.328 ; gain = 1222.258
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:05:08 ; elapsed = 00:05:22 . Memory (MB): peak = 1928.328 ; gain = 1222.258
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:05:08 ; elapsed = 00:05:22 . Memory (MB): peak = 1928.328 ; gain = 1222.258
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:05:09 ; elapsed = 00:05:23 . Memory (MB): peak = 1928.328 ; gain = 1222.258
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:05:09 ; elapsed = 00:05:23 . Memory (MB): peak = 1928.328 ; gain = 1222.258
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |BUFG     |     1|
+|2     |CARRY4   |    51|
+|3     |LUT1     |     4|
+|4     |LUT2     |   208|
+|5     |LUT3     |   128|
+|6     |LUT4     |   326|
+|7     |LUT5     |  2130|
+|8     |LUT6     |  1559|
+|9     |MUXF7    |   579|
+|10    |MUXF8    |   175|
+|11    |RAM64X1S |    32|
+|12    |FDCE     |   738|
+|13    |FDRE     |  2058|
+|14    |FDSE     |  1024|
+|15    |IBUF     |     2|
+|16    |OBUF     |    32|
++------+---------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:05:09 ; elapsed = 00:05:23 . Memory (MB): peak = 1928.328 ; gain = 1222.258
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 85 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:04:48 ; elapsed = 00:05:18 . Memory (MB): peak = 1928.328 ; gain = 1175.059
+Synthesis Optimization Complete : Time (s): cpu = 00:05:09 ; elapsed = 00:05:23 . Memory (MB): peak = 1928.328 ; gain = 1222.258
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.103 . Memory (MB): peak = 1939.621 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 837 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 1943.238 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 32 instances were transformed.
+  RAM64X1S => RAM64X1S (RAMS64E): 32 instances
+
+Synth Design complete | Checksum: ef234158
+INFO: [Common 17-83] Releasing license: Synthesis
+59 Infos, 104 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:05:16 ; elapsed = 00:06:00 . Memory (MB): peak = 1943.238 ; gain = 1414.371
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.012 . Memory (MB): peak = 1943.238 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'D:/5 stage pipeline/Risc-v/Risc-v.runs/synth_1/pc_top.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file pc_top_utilization_synth.rpt -pb pc_top_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Wed Apr 22 19:47:58 2026...
+
+*** Running vivado
+    with args -log pc_top.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source pc_top.tcl
+
+
+
+****** Vivado v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Thu Apr 23 01:26:08 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source pc_top.tcl -notrace
+create_project: Time (s): cpu = 00:00:13 ; elapsed = 00:00:09 . Memory (MB): peak = 524.324 ; gain = 217.160
+Command: read_checkpoint -auto_incremental -incremental {D:/5 stage pipeline/Risc-v/Risc-v.srcs/utils_1/imports/synth_1/pc_top.dcp}
+INFO: [Vivado 12-5825] Read reference checkpoint from D:/5 stage pipeline/Risc-v/Risc-v.srcs/utils_1/imports/synth_1/pc_top.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top pc_top -part xc7a12ticsg325-1L
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a12ti'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a12ti'
+INFO: [Device 21-403] Loading part xc7a12ticsg325-1L
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 13136
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:09 . Memory (MB): peak = 1247.688 ; gain = 541.953
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'pc_top' [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/pc_top.v:1]
+INFO: [Synth 8-6157] synthesizing module 'pc_adder' [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/pc_adder.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'pc_adder' (0#1) [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/pc_adder.v:1]
+INFO: [Synth 8-6157] synthesizing module 'pc' [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/pc.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'pc' (0#1) [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/pc.v:1]
+INFO: [Synth 8-6157] synthesizing module 'instr_mem' [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/instr_mem.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'instr_mem' (0#1) [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/instr_mem.v:1]
+INFO: [Synth 8-6157] synthesizing module 'gshare_predictor' [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/gshare_predictor.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'gshare_predictor' (0#1) [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/gshare_predictor.v:1]
+INFO: [Synth 8-6157] synthesizing module 'btb' [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/btb.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'btb' (0#1) [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/btb.v:1]
+INFO: [Synth 8-6157] synthesizing module 'if_id' [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/if_id.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'if_id' (0#1) [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/if_id.v:1]
+INFO: [Synth 8-6157] synthesizing module 'decoder' [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/decoder.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'decoder' (0#1) [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/decoder.v:1]
+INFO: [Synth 8-6157] synthesizing module 'imm_gen' [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/imm_gen.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'imm_gen' (0#1) [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/imm_gen.v:1]
+INFO: [Synth 8-6157] synthesizing module 'hazard_detection' [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/hazard_detection.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'hazard_detection' (0#1) [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/hazard_detection.v:1]
+INFO: [Synth 8-6157] synthesizing module 'ooo_execute_top' [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/ooo_execute_top.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'ooo_execute_top' (0#1) [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/ooo_execute_top.v:1]
+INFO: [Synth 8-6157] synthesizing module 'Registerfile' [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/Registerfile.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'Registerfile' (0#1) [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/Registerfile.v:1]
+INFO: [Synth 8-6157] synthesizing module 'id_ex' [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/id_ex.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'id_ex' (0#1) [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/id_ex.v:1]
+INFO: [Synth 8-6157] synthesizing module 'forwarding_unit' [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/forwarding_unit.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'forwarding_unit' (0#1) [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/forwarding_unit.v:1]
+INFO: [Synth 8-6157] synthesizing module 'alu_control' [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/alu_control.v:1]
+INFO: [Synth 8-226] default block is never used [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/alu_control.v:26]
+INFO: [Synth 8-6155] done synthesizing module 'alu_control' (0#1) [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/alu_control.v:1]
+INFO: [Synth 8-6157] synthesizing module 'alu' [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/alu.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'alu' (0#1) [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/alu.v:1]
+INFO: [Synth 8-6157] synthesizing module 'ex_mem' [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/ex_mem.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'ex_mem' (0#1) [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/ex_mem.v:1]
+INFO: [Synth 8-6157] synthesizing module 'data_mem' [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/data_mem.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'data_mem' (0#1) [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/data_mem.v:1]
+INFO: [Synth 8-6157] synthesizing module 'mem_wb' [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/mem_wb.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'mem_wb' (0#1) [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/mem_wb.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'pc_top' (0#1) [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/pc_top.v:1]
+WARNING: [Synth 8-7137] Register btb_tag_reg in module btb has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code 
+WARNING: [Synth 8-7137] Register btb_target_reg in module btb has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code 
+WARNING: [Synth 8-4767] Trying to implement RAM 'btb_tag_reg' in registers. Block RAM or DRAM implementation is not possible; see log for reasons. [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/btb.v:28]
+Reason is one or more of the following :
+	1: RAM is sensitive to asynchronous reset signal. this RTL style is not supported. 
+WARNING: [Synth 8-4767] Trying to implement RAM 'btb_target_reg' in registers. Block RAM or DRAM implementation is not possible; see log for reasons. [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/btb.v:29]
+Reason is one or more of the following :
+	1: RAM is sensitive to asynchronous reset signal. this RTL style is not supported. 
+WARNING: [Synth 8-6014] Unused sequential element issue_idx_reg was removed.  [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/ooo_execute_top.v:60]
+WARNING: [Synth 8-6014] Unused sequential element dispatch_idx_reg was removed.  [D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/ooo_execute_top.v:81]
+WARNING: [Synth 8-7129] Port addr[31] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[30] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[29] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[28] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[27] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[26] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[25] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[24] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[23] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[22] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[21] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[20] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[19] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[18] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[17] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[16] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[15] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[14] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[13] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[12] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[11] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[10] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[9] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[8] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[1] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[0] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rs1_tag[4] in module ooo_execute_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rs2_tag[4] in module ooo_execute_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_fetch[31] in module gshare_predictor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_fetch[30] in module gshare_predictor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_fetch[29] in module gshare_predictor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_fetch[28] in module gshare_predictor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_fetch[27] in module gshare_predictor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_fetch[26] in module gshare_predictor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_fetch[25] in module gshare_predictor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_fetch[24] in module gshare_predictor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_fetch[23] in module gshare_predictor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_fetch[22] in module gshare_predictor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_fetch[21] in module gshare_predictor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_fetch[20] in module gshare_predictor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_fetch[19] in module gshare_predictor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_fetch[18] in module gshare_predictor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_fetch[17] in module gshare_predictor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_fetch[16] in module gshare_predictor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_fetch[15] in module gshare_predictor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_fetch[14] in module gshare_predictor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_fetch[13] in module gshare_predictor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_fetch[12] in module gshare_predictor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_fetch[1] in module gshare_predictor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_fetch[0] in module gshare_predictor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[31] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[30] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[29] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[28] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[27] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[26] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[25] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[24] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[23] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[22] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[21] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[20] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[19] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[18] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[17] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[16] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[15] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[14] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[13] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[12] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[11] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[10] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[1] in module instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[0] in module instr_mem is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:20 ; elapsed = 00:00:23 . Memory (MB): peak = 1545.285 ; gain = 839.551
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:20 ; elapsed = 00:00:24 . Memory (MB): peak = 1545.285 ; gain = 839.551
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:20 ; elapsed = 00:00:24 . Memory (MB): peak = 1545.285 ; gain = 839.551
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.206 . Memory (MB): peak = 1545.285 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [D:/5 stage pipeline/Risc-v/Risc-v.srcs/constrs_1/new/timing.xdc]
+Finished Parsing XDC File [D:/5 stage pipeline/Risc-v/Risc-v.srcs/constrs_1/new/timing.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.008 . Memory (MB): peak = 1621.977 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.210 . Memory (MB): peak = 1621.977 ; gain = 0.000
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:33 ; elapsed = 00:00:38 . Memory (MB): peak = 1621.977 ; gain = 916.242
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a12ticsg325-1L
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:33 ; elapsed = 00:00:38 . Memory (MB): peak = 1621.977 ; gain = 916.242
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:33 ; elapsed = 00:00:38 . Memory (MB): peak = 1621.977 ; gain = 916.242
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:49 ; elapsed = 00:00:57 . Memory (MB): peak = 1621.977 ; gain = 916.242
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   32 Bit       Adders := 12    
+	   3 Input   32 Bit       Adders := 9     
+	   2 Input    4 Bit       Adders := 1     
+	   2 Input    2 Bit       Adders := 1     
++---XORs : 
+	   2 Input     32 Bit         XORs := 9     
+	   2 Input     10 Bit         XORs := 1     
++---Registers : 
+	               32 Bit    Registers := 94    
+	               10 Bit    Registers := 3     
+	                8 Bit    Registers := 3     
+	                7 Bit    Registers := 2     
+	                6 Bit    Registers := 8     
+	                5 Bit    Registers := 21    
+	                4 Bit    Registers := 58    
+	                3 Bit    Registers := 1     
+	                2 Bit    Registers := 1024  
+	                1 Bit    Registers := 29    
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 101   
+	   3 Input   32 Bit        Muxes := 2     
+	 257 Input   32 Bit        Muxes := 1     
+	   2 Input   10 Bit        Muxes := 2     
+	   2 Input    8 Bit        Muxes := 9     
+	   2 Input    7 Bit        Muxes := 3     
+	   2 Input    6 Bit        Muxes := 2     
+	   2 Input    5 Bit        Muxes := 7     
+	   2 Input    4 Bit        Muxes := 4     
+	   2 Input    3 Bit        Muxes := 3     
+	   2 Input    2 Bit        Muxes := 5     
+	   2 Input    1 Bit        Muxes := 1218  
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 40 (col length:40)
+BRAMs: 40 (col length: RAMB18 40 RAMB36 20)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:03:44 ; elapsed = 00:04:15 . Memory (MB): peak = 1748.492 ; gain = 1042.758
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++------------+------------+-----------+----------------------+----------------+
+|Module Name | RTL Object | Inference | Size (Depth x Width) | Primitives     | 
++------------+------------+-----------+----------------------+----------------+
+|i_1/dmem    | ram_reg    | Implied   | 64 x 32              | RAM64X1S x 32  | 
++------------+------------+-----------+----------------------+----------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:03:50 ; elapsed = 00:04:21 . Memory (MB): peak = 1748.492 ; gain = 1042.758
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:04:35 ; elapsed = 00:05:10 . Memory (MB): peak = 2123.812 ; gain = 1418.078
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Final Mapping Report
++------------+------------+-----------+----------------------+----------------+
+|Module Name | RTL Object | Inference | Size (Depth x Width) | Primitives     | 
++------------+------------+-----------+----------------------+----------------+
+|i_1/dmem    | ram_reg    | Implied   | 64 x 32              | RAM64X1S x 32  | 
++------------+------------+-----------+----------------------+----------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:04:40 ; elapsed = 00:05:15 . Memory (MB): peak = 2123.812 ; gain = 1418.078
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:04:50 ; elapsed = 00:05:29 . Memory (MB): peak = 2123.812 ; gain = 1418.078
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:04:50 ; elapsed = 00:05:29 . Memory (MB): peak = 2123.812 ; gain = 1418.078
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:04:51 ; elapsed = 00:05:30 . Memory (MB): peak = 2123.812 ; gain = 1418.078
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:04:51 ; elapsed = 00:05:30 . Memory (MB): peak = 2123.812 ; gain = 1418.078
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:04:51 ; elapsed = 00:05:30 . Memory (MB): peak = 2123.812 ; gain = 1418.078
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:04:52 ; elapsed = 00:05:30 . Memory (MB): peak = 2123.812 ; gain = 1418.078
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |BUFG     |     1|
+|2     |CARRY4   |    75|
+|3     |LUT1     |    38|
+|4     |LUT2     |    61|
+|5     |LUT3     |   336|
+|6     |LUT4     |   128|
+|7     |LUT5     |   512|
+|8     |LUT6     |  1105|
+|9     |MUXF7    |   128|
+|10    |MUXF8    |    64|
+|11    |RAM64X1S |    32|
+|12    |FDCE     |   739|
+|13    |FDRE     |   849|
+|14    |FDSE     |     1|
+|15    |IBUF     |     2|
+|16    |OBUF     |    32|
++------+---------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:04:52 ; elapsed = 00:05:30 . Memory (MB): peak = 2123.812 ; gain = 1418.078
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:04:27 ; elapsed = 00:05:26 . Memory (MB): peak = 2123.812 ; gain = 1341.387
+Synthesis Optimization Complete : Time (s): cpu = 00:04:52 ; elapsed = 00:05:31 . Memory (MB): peak = 2123.812 ; gain = 1418.078
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.109 . Memory (MB): peak = 2123.812 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 299 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2123.812 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 32 instances were transformed.
+  RAM64X1S => RAM64X1S (RAMS64E): 32 instances
+
+Synth Design complete | Checksum: 99687b2e
+INFO: [Common 17-83] Releasing license: Synthesis
+59 Infos, 80 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:05:01 ; elapsed = 00:06:07 . Memory (MB): peak = 2123.812 ; gain = 1593.527
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.021 . Memory (MB): peak = 2123.812 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'D:/5 stage pipeline/Risc-v/Risc-v.runs/synth_1/pc_top.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file pc_top_utilization_synth.rpt -pb pc_top_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Apr 23 01:32:31 2026...

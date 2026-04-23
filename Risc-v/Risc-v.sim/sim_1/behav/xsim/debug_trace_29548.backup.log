@@ -1,0 +1,58 @@
+#-----------------------------------------------------------
+# xsim v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Thu Apr 23 00:54:27 2026
+# Process ID         : 29548
+# Current directory  : D:/5 stage pipeline/Risc-v/Risc-v.sim/sim_1/behav/xsim
+# Command line       : xsim.exe -log debug_trace.log -mode tcl -source {xsim.dir/tb_pc_top_dbg2/xsim_script.tcl}
+# Log file           : D:/5 stage pipeline/Risc-v/Risc-v.sim/sim_1/behav/xsim/debug_trace.log
+# Journal file       : D:/5 stage pipeline/Risc-v/Risc-v.sim/sim_1/behav/xsim\xsim.jou
+# Running On         : viruz
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i5-12450H
+# CPU Frequency      : 2496 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 12
+# Host memory        : 16831 MB
+# Swap memory        : 8615 MB
+# Total Virtual      : 25447 MB
+# Available Virtual  : 3200 MB
+#-----------------------------------------------------------
+source xsim.dir/tb_pc_top_dbg2/xsim_script.tcl
+# xsim {tb_pc_top_dbg2} -autoloadwcfg -tclbatch {debug_trace.tcl}
+Time resolution is 1 ps
+source debug_trace.tcl
+## run 11000ns
+## for {set i 0} {$i < 25} {incr i} {
+##   run 10ns
+##   puts "t=[current_time] pc=[get_value /tb_pc_top/uut/pc] instr=[get_value /tb_pc_top/uut/instr_id] rd=[get_value /tb_pc_top/uut/rd] dispatch=[get_value /tb_pc_top/uut/ooo_dispatch_valid] next_tag=[get_value /tb_pc_top/uut/next_tag] cdb_valid=[get_value /tb_pc_top/uut/cdb_valid] cdb_tag=[get_value /tb_pc_top/uut/cdb_tag] cdb_result=[get_value /tb_pc_top/uut/cdb_result] we=[get_value /tb_pc_top/uut/rf/we] wrd=[get_value /tb_pc_top/uut/rf/rd] wdata=[get_value /tb_pc_top/uut/rf/wd]"
+## }
+t=11010 ns pc=00000004 instr=00500093 rd=01 dispatch=1 next_tag=1 cdb_valid=0 cdb_tag=0 cdb_result=00000000 we=0 wrd=00 wdata=00000000
+t=11020 ns pc=00000008 instr=00a00113 rd=02 dispatch=1 next_tag=2 cdb_valid=0 cdb_tag=0 cdb_result=00000000 we=0 wrd=00 wdata=00000000
+t=11030 ns pc=0000000c instr=002081b3 rd=03 dispatch=1 next_tag=3 cdb_valid=1 cdb_tag=1 cdb_result=00000005 we=1 wrd=01 wdata=00000005
+t=11040 ns pc=00000010 instr=00118233 rd=04 dispatch=1 next_tag=4 cdb_valid=1 cdb_tag=2 cdb_result=0000000a we=1 wrd=02 wdata=0000000a
+t=11050 ns pc=00000014 instr=003102b3 rd=05 dispatch=1 next_tag=5 cdb_valid=0 cdb_tag=2 cdb_result=0000000a we=0 wrd=02 wdata=0000000a
+t=11060 ns pc=00000018 instr=0000006f rd=00 dispatch=0 next_tag=6 cdb_valid=0 cdb_tag=2 cdb_result=0000000a we=0 wrd=03 wdata=00000000
+t=11070 ns pc=0000001c instr=00000013 rd=00 dispatch=1 next_tag=6 cdb_valid=0 cdb_tag=2 cdb_result=0000000a we=0 wrd=04 wdata=00000005
+t=11080 ns pc=00000020 instr=00000013 rd=00 dispatch=1 next_tag=7 cdb_valid=0 cdb_tag=2 cdb_result=0000000a we=0 wrd=05 wdata=0000000a
+t=11090 ns pc=00000024 instr=00000013 rd=00 dispatch=1 next_tag=8 cdb_valid=1 cdb_tag=6 cdb_result=00000000 we=1 wrd=00 wdata=00000000
+t=11100 ns pc=00000028 instr=00000013 rd=00 dispatch=1 next_tag=9 cdb_valid=1 cdb_tag=7 cdb_result=00000000 we=1 wrd=00 wdata=00000000
+t=11110 ns pc=0000002c instr=00000013 rd=00 dispatch=1 next_tag=a cdb_valid=1 cdb_tag=8 cdb_result=00000000 we=1 wrd=00 wdata=00000000
+t=11120 ns pc=00000030 instr=00000013 rd=00 dispatch=1 next_tag=b cdb_valid=1 cdb_tag=9 cdb_result=00000000 we=1 wrd=00 wdata=00000000
+t=11130 ns pc=00000034 instr=00000013 rd=00 dispatch=1 next_tag=c cdb_valid=1 cdb_tag=a cdb_result=00000000 we=1 wrd=00 wdata=00000000
+t=11140 ns pc=00000038 instr=00000013 rd=00 dispatch=1 next_tag=d cdb_valid=1 cdb_tag=b cdb_result=00000000 we=1 wrd=00 wdata=00000000
+t=11150 ns pc=0000003c instr=00000013 rd=00 dispatch=1 next_tag=e cdb_valid=1 cdb_tag=c cdb_result=00000000 we=1 wrd=00 wdata=00000000
+t=11160 ns pc=00000040 instr=00000013 rd=00 dispatch=1 next_tag=f cdb_valid=1 cdb_tag=d cdb_result=00000000 we=1 wrd=00 wdata=00000000
+t=11170 ns pc=00000044 instr=00000013 rd=00 dispatch=1 next_tag=1 cdb_valid=1 cdb_tag=e cdb_result=00000000 we=1 wrd=00 wdata=00000000
+t=11180 ns pc=00000048 instr=00000013 rd=00 dispatch=1 next_tag=2 cdb_valid=1 cdb_tag=f cdb_result=00000000 we=1 wrd=00 wdata=00000000
+t=11190 ns pc=0000004c instr=00000013 rd=00 dispatch=1 next_tag=3 cdb_valid=1 cdb_tag=1 cdb_result=00000000 we=1 wrd=00 wdata=00000000
+t=11200 ns pc=00000050 instr=00000013 rd=00 dispatch=1 next_tag=4 cdb_valid=1 cdb_tag=2 cdb_result=00000000 we=1 wrd=00 wdata=00000000
+t=11210 ns pc=00000054 instr=00000013 rd=00 dispatch=1 next_tag=5 cdb_valid=1 cdb_tag=3 cdb_result=0000000a we=1 wrd=00 wdata=0000000a
+t=11220 ns pc=00000058 instr=00000013 rd=00 dispatch=1 next_tag=6 cdb_valid=1 cdb_tag=4 cdb_result=00000000 we=1 wrd=00 wdata=00000000
+t=11230 ns pc=0000005c instr=00000013 rd=00 dispatch=1 next_tag=7 cdb_valid=1 cdb_tag=5 cdb_result=00000000 we=1 wrd=00 wdata=00000000
+t=11240 ns pc=00000060 instr=00000013 rd=00 dispatch=1 next_tag=8 cdb_valid=1 cdb_tag=6 cdb_result=00000000 we=1 wrd=00 wdata=00000000
+t=11250 ns pc=00000064 instr=00000013 rd=00 dispatch=1 next_tag=9 cdb_valid=1 cdb_tag=7 cdb_result=00000000 we=1 wrd=00 wdata=00000000
+INFO: [Common 17-206] Exiting xsim at Thu Apr 23 00:54:30 2026...

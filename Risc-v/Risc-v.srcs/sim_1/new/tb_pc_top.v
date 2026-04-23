@@ -10,16 +10,23 @@ pc_top uut (
     .reset(reset)
 );
 
-// clock
+// 100MHz clock (10ns period)
 always #5 clk = ~clk;
 
 initial begin
+    // Initialize signals
     clk = 0;
     reset = 1;
 
-    #10 reset = 0;
+    // Wait for the Gshare PHT and BTB to finish their internal initialization
+    // 1024 cycles * 10ns = 10,240ns. Let's do 11,000ns to be safe.
+    #11000 reset = 0;
 
-    #80 $finish;
+    // Run the simulation for enough time to see the loop execute multiple times
+    #2000; 
+    
+    $display("Simulation Finished. Check waveforms for flush and predict_taken.");
+    $finish;
 end
 
 endmodule

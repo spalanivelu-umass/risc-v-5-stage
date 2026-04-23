@@ -8,13 +8,16 @@ Pass Through NonSizing Optimizer
 Completed static elaboration
 Starting simulation data flow analysis
 WARNING: [XSIM 43-4099] "D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/pc_top.v" Line 1. Module pc_top doesn't have a timescale but at least one module in design has a timescale.
-WARNING: [XSIM 43-4099] "D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/pc.v" Line 1. Module pc doesn't have a timescale but at least one module in design has a timescale.
 WARNING: [XSIM 43-4099] "D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/pc_adder.v" Line 1. Module pc_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/pc.v" Line 1. Module pc doesn't have a timescale but at least one module in design has a timescale.
 WARNING: [XSIM 43-4099] "D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/instr_mem.v" Line 1. Module instr_mem doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/gshare_predictor.v" Line 1. Module gshare_predictor doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/btb.v" Line 1. Module btb doesn't have a timescale but at least one module in design has a timescale.
 WARNING: [XSIM 43-4099] "D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/if_id.v" Line 1. Module if_id doesn't have a timescale but at least one module in design has a timescale.
 WARNING: [XSIM 43-4099] "D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/decoder.v" Line 1. Module decoder doesn't have a timescale but at least one module in design has a timescale.
 WARNING: [XSIM 43-4099] "D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/imm_gen.v" Line 1. Module imm_gen doesn't have a timescale but at least one module in design has a timescale.
 WARNING: [XSIM 43-4099] "D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/hazard_detection.v" Line 1. Module hazard_detection doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/ooo_execute_top.v" Line 1. Module ooo_execute_top doesn't have a timescale but at least one module in design has a timescale.
 WARNING: [XSIM 43-4099] "D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/Registerfile.v" Line 1. Module Registerfile doesn't have a timescale but at least one module in design has a timescale.
 WARNING: [XSIM 43-4099] "D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/id_ex.v" Line 1. Module id_ex doesn't have a timescale but at least one module in design has a timescale.
 WARNING: [XSIM 43-4099] "D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/forwarding_unit.v" Line 1. Module forwarding_unit doesn't have a timescale but at least one module in design has a timescale.
@@ -25,13 +28,16 @@ WARNING: [XSIM 43-4099] "D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/da
 WARNING: [XSIM 43-4099] "D:/5 stage pipeline/Risc-v/Risc-v.srcs/sources_1/new/mem_wb.v" Line 1. Module mem_wb doesn't have a timescale but at least one module in design has a timescale.
 Completed simulation data flow analysis
 Time Resolution for simulation is 1ps
-Compiling module xil_defaultlib.pc
 Compiling module xil_defaultlib.pc_adder
+Compiling module xil_defaultlib.pc
 Compiling module xil_defaultlib.instr_mem
+Compiling module xil_defaultlib.gshare_predictor
+Compiling module xil_defaultlib.btb
 Compiling module xil_defaultlib.if_id
 Compiling module xil_defaultlib.decoder
 Compiling module xil_defaultlib.imm_gen
 Compiling module xil_defaultlib.hazard_detection
+Compiling module xil_defaultlib.ooo_execute_top
 Compiling module xil_defaultlib.Registerfile
 Compiling module xil_defaultlib.id_ex
 Compiling module xil_defaultlib.forwarding_unit

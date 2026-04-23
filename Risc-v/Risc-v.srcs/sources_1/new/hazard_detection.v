@@ -5,13 +5,15 @@ module hazard_detection (
     input mem_read_ex,
     output reg stall
 );
-    always @(*) begin
-        // If the instruction in EX is a LOAD (mem_read == 1)
-        // AND its destination (rd) is a source we need in ID (rs1 or rs2)
-        if (mem_read_ex && ((rd_ex == rs1_id) || (rd_ex == rs2_id)) && (rd_ex != 0)) begin
-            stall = 1'b1; // Trigger the pause
-        end else begin
-            stall = 1'b0; // Keep running
-        end
+
+always @(*) begin
+    if (mem_read_ex && (rd_ex != 5'b0) &&
+        (((rd_ex == rs1_id) && (rs1_id != 5'b0)) ||
+         ((rd_ex == rs2_id) && (rs2_id != 5'b0)))) begin
+        stall = 1'b1;
+    end else begin
+        stall = 1'b0;
     end
+end
+
 endmodule

@@ -1,0 +1,41 @@
+#-----------------------------------------------------------
+# xsim v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Thu Apr 23 00:59:32 2026
+# Process ID         : 30464
+# Current directory  : D:/5 stage pipeline/Risc-v/Risc-v.sim/sim_1/behav/xsim
+# Command line       : xsim.exe -log debug_regs.log -mode tcl -source {xsim.dir/tb_pc_top_dbg7/xsim_script.tcl}
+# Log file           : D:/5 stage pipeline/Risc-v/Risc-v.sim/sim_1/behav/xsim/debug_regs.log
+# Journal file       : D:/5 stage pipeline/Risc-v/Risc-v.sim/sim_1/behav/xsim\xsim.jou
+# Running On         : viruz
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i5-12450H
+# CPU Frequency      : 2496 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 12
+# Host memory        : 16831 MB
+# Swap memory        : 8615 MB
+# Total Virtual      : 25447 MB
+# Available Virtual  : 3283 MB
+#-----------------------------------------------------------
+source xsim.dir/tb_pc_top_dbg7/xsim_script.tcl
+# xsim {tb_pc_top_dbg7} -autoloadwcfg -tclbatch {debug_regs.tcl}
+Time resolution is 1 ps
+source debug_regs.tcl
+## run -all
+Simulation Finished. Check waveforms for flush and predict_taken.
+$finish called at time : 13 us : File "D:/5 stage pipeline/Risc-v/Risc-v.srcs/sim_1/new/tb_pc_top.v" Line 29
+## puts "x1=[get_value /tb_pc_top/uut/rf/registers[1]]"
+x1=00000005
+## puts "x2=[get_value /tb_pc_top/uut/rf/registers[2]]"
+x2=0000000a
+## puts "x3=[get_value /tb_pc_top/uut/rf/registers[3]]"
+x3=0000000f
+## puts "x4=[get_value /tb_pc_top/uut/rf/registers[4]]"
+x4=00000014
+## puts "x5=[get_value /tb_pc_top/uut/rf/registers[5]]"
+x5=00000019
+INFO: [Common 17-206] Exiting xsim at Thu Apr 23 00:59:34 2026...
